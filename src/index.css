@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* petit confort */
+html, body {
+  height: 100%;
+}
